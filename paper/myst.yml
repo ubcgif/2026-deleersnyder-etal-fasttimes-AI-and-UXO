@@ -1,31 +1,37 @@
 # See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
-  # id: ubcgif-YEAR-AUTHORS-JOURNAL
-  # title: TITLE OF PAPER
-  # description: SHORT DESCRIPTION HERE
+  # id: ubcgif-2026-deleersnyder-etal-fastTIMES
+  # title: When can AI decide what to dig? Toward acceptance criteria for machine learning in UXO classification
+  # description: Paper that deals with the question how AI can complement and/or replace steps in Advanced Geophysical Classification (UXO remediation) workflows. 
   authors:
-    # - name: AUTHOR 1
-    #   email: EMAIL
-    #   corresponding: true
-    #   orcid: ORCID
-    #   affiliation:
-    #     id: ubc
-    #     name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia
-    # - name: Lindsey J. Heagy
-    #   email: lheagy@eoas.ubc.ca
-    #   corresponding: true
-    #   orcid: 0000-0002-1551-5926
-    #   affiliation: ubc
+    - name: Wouter Deleersnyder
+      email: wdls@eoas.ubc.ca
+      corresponding: true
+      orcid: 0000-0003-4481-1801
+      affiliation:
+        id: ubc
+        name: Geophysical Inversion Facility, University of British Columbia, Vancouver, British Columbia
+    - name: Lindsey J. Heagy
+      email: lheagy@eoas.ubc.ca
+      corresponding: false
+      orcid: 0000-0002-1551-5926
+      affiliation: ubc
+    - name: Jorge Lopez-Alvis
+      affiliation:
+        name: Universidad Nacional Autónoma de México
+    - name: Laurens Beran
+      affiliation:
+        name: Black Tusk Geophysics
   # doi: DOI
   # arxiv: ARXIV
   # github: GITHUB-URL
-  # date: YYYY-MM-DD # date of publication
+  date: 2026-12-01 # date of publication
   # license: CC-BY-4.0  # uncomment this and the line below if open access
-  # open_access: true
+  open_access: true
   venue:
-    # title: JOURNAL NAME
-    # url: JOURNAL URL
+    title: FastTIMES
+    url: https://www.eegs.org/fasttimes
   history:
     # received: YYYY-MM-DD
     # accepted: YYYY-MM-DD
@@ -38,12 +44,12 @@ project:
   abbreviations:
     # CSEM: controlled source electromagnetics
     # EM: electromagnetics
-  thumbnail: thumbnail.png
+  thumbnail: FastTimes-Fig1.png
   numbering:
     headings: true
 site:
   template: article-theme
   actions:
     - title: pdf
-      # url: NAME-OF-PDF.pdf
+      url: deleersnyder2026fasttimes.pdf
       static: true
