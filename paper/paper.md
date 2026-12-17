@@ -7,7 +7,7 @@ abstract: |
 
 ## Introduction
 
-Advanced geophysical classification (AGC) lets practitioners use multicomponent electromagnetic induction (EMI) data to separate targets of interest (TOI) from clutter. It suits machine learning well: datasets are large, munition signatures are physically understood [@pasion2001], and labeled training data can be simulated.
+Advanced geophysical classification (AGC) lets practitioners use multicomponent electromagnetic induction (EMI) data to separate targets of interest (TOI) from clutter. It suits machine learning well: datasets are large, munition signatures are physically understood [@pasion2001], and labeled training data can be simulated [@heagy2020].
 
 Yet, in general, the best-performing ML models are often the least transparent. The question is thus not whether AI can classify UXO, but when does it perform well enough to inform dig decisions, and how we would know. Our position is this: We should accept AI for UXO classification when it can demonstrate that it meets the same standards as physics-based classification. Because its failure modes are less transparent, that demonstration requires a dedicated workflow-level testing before field use.
 

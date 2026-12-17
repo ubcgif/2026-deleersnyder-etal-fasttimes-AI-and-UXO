@@ -1,9 +1,9 @@
 # See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
-  # id: ubcgif-2026-deleersnyder-etal-fastTIMES
-  # title: When can AI decide what to dig? Toward acceptance criteria for machine learning in UXO classification
-  # description: Paper that deals with the question how AI can complement and/or replace steps in Advanced Geophysical Classification (UXO remediation) workflows. 
+  id: ubcgif-2026-deleersnyder-etal-fastTIMES
+  title: When can AI decide what to dig? Toward acceptance criteria for machine learning in UXO classification
+  description: Paper that deals with the question how AI can complement and/or replace steps in Advanced Geophysical Classification (UXO remediation) workflows. 
   authors:
     - name: Wouter Deleersnyder
       email: wdls@eoas.ubc.ca
@@ -32,7 +32,7 @@ project:
   venue:
     title: FastTIMES
     url: https://www.eegs.org/fasttimes
-  history:
+  # history:
     # received: YYYY-MM-DD
     # accepted: YYYY-MM-DD
     # published: YYYY-MM-DD
