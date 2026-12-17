@@ -1,75 +1,29 @@
-# Template repository for papers by the GIF group
+# When can AI decide what to dig? Toward acceptance criteria for machine learning in UXO classification
 
-Please use this repository as a template for papers
+_Wouter Deleersnyder, Lindsey J. Heagy, Jorge Lopez-Alvis, and Laurens Beran_
 
-## Repository name
+[FastTIMES, v. 28, no. 4 (December 2026)](https://www.eegs.org/fasttimes)
 
-The naming convention should follow 
-
-```
-year-authors-journal-short-title
-```
-
-As an example for two authors: 
-```
-2023-heagy-oldenburg-gji-casing-permeability
-```
-
-if there are more than 2 authors, you can use `etal` to indicate multiple authors, e.g. 
-```
-2024-heagy-etal-tle-future-of-applied-geophysics
-```
-
-## Contents
-
-The paper should be put in a `paper` folder. You can put the original latex there. The published pdf from the journal should also be included here. 
-
-Please also include a `thumbnail.png`. This should be a high-impact figure from the paper. 
-
-## MyST.md
-
-The key file that you will need to update is the `myst.yml` file which is located in the `paper` folder. You will need to fill out the fields that are currently commented out. 
-
-The project id should follow the pattern `ubcgif-YEAR-AUTHORS-JOURNAL`, e.g. `ubcgif-2023-heagy-oldenburg-gji` or `2024-heagy-etal-tle`
-
-Descriptions of the fields is available here: https://mystmd.org/guide/frontmatter#available-frontmatter-fields
-
-## Previewing the site
-
-You can preview the build using MyST. Please have MyST installed ([instructions](https://mystmd.org/guide/installing)). From the `paper` folder, you can then run 
-
-```
-myst start
-```
-
-and a preview will launch, usually from `http://localhost:3000`
-
-Also, whenever you create a pull-request to the repo, curvenote will build you a preview 🚀. A link will be added to the comment thread that looks something like this 
-
-![image](https://github.com/ubcgif/template-repository-paper/assets/6361812/b7a144c5-8458-474b-98c4-9e5890ac859e)
-
-
-## README 
-Please use the following as a template for the 
-```
-# Template repository for papers
-
-_Authors_
-
-[https://doi.org/XXX](https://doi.org/XXX)
-
-![thumbnail](./paper/thumbnail.png)
+![thumbnail](./paper/FastTimes-Fig1.png)
 
 ## Summary
 
-Summary of the paper here (pulled from abstract/summary of paper) 
+Machine learning can detect and classify unexploded ordnance (UXO) in electromagnetic data, but under what conditions can we trust it? We argue that AI must meet the same remediation objectives as physics-based classification. Because its failures are less transparent, it must also demonstrate this through workflow-level testing before field use. Drawing on a neural network applied to marine data, we outline a digital testing framework and invite the community to provide extra stress tests.
 
 ## Citation
 
-Please include the formatted citation along with bibtex for the reference
+Deleersnyder, W., Heagy, L. J., Lopez-Alvis, J., and Beran, L., 2026, When can AI decide what to dig? Toward acceptance criteria for machine learning in UXO classification: FastTIMES, v. 28, no. 4, p. 37–40.
 
+```bibtex
+@article{deleersnyder2026fasttimes,
+  author  = {Deleersnyder, Wouter and Heagy, Lindsey J. and Lopez-Alvis, Jorge and Beran, Laurens},
+  title   = {When can {AI} decide what to dig? Toward acceptance criteria for machine learning in {UXO} classification},
+  journal = {FastTIMES},
+  volume  = {28},
+  number  = {4},
+  pages   = {37--40},
+  year    = {2026},
+  month   = dec,
+  url     = {https://www.eegs.org/fasttimes}
+}
 ```
-
-## Examples
-- https://github.com/ubcgif/2023-heagy-oldenburg-gji-casing-permeability
-- https://github.com/ubcgif/2024-heagy-etal-tle-future-of-applied-geophysics
